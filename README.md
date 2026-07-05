@@ -1,4 +1,4 @@
-# The Cubing Company — React
+# The Cubing Company
 
 A React (Vite) port of the static site. Same markup, styling, cube scroll-in
 animation, theme toggle, and mobile menu — just componentized.
