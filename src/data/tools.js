@@ -41,9 +41,9 @@ export const tools = [
     desc: 'Generate a personalized cubing profile card and share it anywhere.',
   },
   {
-    href: 'https://kzmljv409ovcg5w1pbhv.lite.vusercontent.net/',
+    href: 'https://cubeclash.thecubingcompany.com/',
     bg: '#fbedbf',
-    img: '/images/rubiks_race.png',
+    img: '/images/cube_clash.png',
     alt: "Cube clash game",
     title: "Cube Clash",
     desc: 'A fast, fun game to test how quickly you can recreate patterns and scrambles.',
